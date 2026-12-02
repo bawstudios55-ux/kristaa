@@ -218,6 +218,9 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 .hero .in{padding:0 22px;max-width:100%}
 .hero .cue{bottom:18px}
 }
+
+#range.js .sl{animation:none !important;will-change:transform}
+@supports not (overflow:clip){.k2{overflow:visible}}
 </style></head><body><div class="k2">
 <header>
 <input type="checkbox" id="mn" class="sr" aria-label="Open menu">
@@ -290,4 +293,5 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 <footer class="ft"><div class="wrap"><img src="assets/word_bg.webp" alt="KRISTAA"><nav aria-label="Footer"><a href="#range">Shop</a><a href="#quality">Quality</a><a href="#contact">Dealers</a><a href="#faq">FAQ</a></nav><small>© 2026 KGP Beverages · www.kristaawater.com</small></div></footer>
 <div class="fl"><a class="pillbtn" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></i></a></div>
 </div>
+<script>(function(){var w=document.getElementById('range'),t=w&&w.querySelector('.sl');if(!t)return;w.classList.add('js');function u(){var r=w.getBoundingClientRect(),vh=window.innerHeight,tot=r.height-vh,p=tot>0?-r.top/tot:0;p=Math.max(0,Math.min(1,p));var mx=Math.max(0,t.scrollWidth-document.documentElement.clientWidth);t.style.transform='translate3d('+(-p*mx)+'px,0,0)'}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);addEventListener('load',u);u()})();</script>
 </body></html>
