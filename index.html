@@ -150,20 +150,14 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 .pillbtn:hover{background:#7a2a42}.pillbtn.lt:hover{background:#fff}
 .cd .im{overflow:hidden}
 .cd .tx{position:relative}
-.nvb{position:absolute;right:20px;bottom:20px;display:flex;gap:8px}
-.nvb a{width:46px;height:46px;border-radius:50%;background:#F7F4EE;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(14px);transition:opacity .35s,transform .35s,background .3s}
-.nvb a svg{width:20px;height:20px;stroke:#5A1228;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.cd:hover .nvb a,.cd:focus-within .nvb a{opacity:1;transform:none}
-.nvb a:hover{background:#fff}
-@media (hover:none){.nvb a{opacity:1;transform:none}}
-.hs:hover,.hs:focus{transform:scale(1.15);background:#5A1228}
+.cd:hover .hs:hover,.hs:focus{transform:scale(1.15);background:#5A1228}
 .hs:hover::after,.hs:focus::after{color:#F7F4EE}
 .hs:hover::before{border-color:#5A1228}
 @media (max-width:860px){.cd .tx{padding-bottom:84px}}
 
 /* scroll effects from the reference */
 .hero{position:sticky;top:0;z-index:0}
-.hero~*{position:relative;z-index:1}
+.hero~section,.hero~footer{position:relative;z-index:1}
 .hero~.sec,.hero~.faq,.hero~.ft,.hero~.mqw{background:#F7F4EE}
 #range{border-radius:32px 32px 0 0;margin-top:-32px}
 .dealer{border-radius:36px;margin-left:12px;margin-right:12px}
@@ -195,8 +189,7 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 #range .pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-top:70px}
 #range .sl{overflow:visible;scroll-snap-type:none;width:max-content;padding-left:max(24px,calc((100vw - 1192px)/2));padding-right:max(24px,calc((100vw - 1192px)/2));animation:track linear both;animation-timeline:--pin;animation-range:cover 25% cover 75%}
 #range .cd{flex:0 0 min(900px,76vw)}
-#range .nvb{display:none}
-}
+#range }
 @media (max-width:860px){
 #range{height:520vh}
 #range .pin{padding-top:64px;justify-content:flex-start}
@@ -219,8 +212,18 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 .hero .cue{bottom:18px}
 }
 
-#range.js .sl{animation:none !important;will-change:transform}
+#range.js .sl{animation:none !important}
 @supports not (overflow:clip){.k2{overflow:visible}}
+
+/* restored: full-width dealer block, no overlap */
+.dealer{margin:0 !important;border-radius:36px 36px 0 0;animation:none !important}
+#moments{padding-bottom:90px}
+/* hero: show the whole video frame on computers */
+@media (min-width:861px){.hero{min-height:0;aspect-ratio:16/9;max-height:100vh}.hero .in{padding:0 24px}}
+/* mobile: no heavy clip-path shrink */
+@media (max-width:860px){.hero{animation:none !important}}
+.fl{position:fixed !important;z-index:60}
+@media (max-width:860px){.fl{right:14px;bottom:14px}.fl .pillbtn{padding:0;min-height:48px;width:48px;justify-content:center}.fl .pillbtn .tf{display:none}.fl .pillbtn i{width:48px;height:48px;background:#5A1228}.fl .pillbtn svg{stroke:#F7F4EE}}
 </style></head><body><div class="k2">
 <header>
 <input type="checkbox" id="mn" class="sr" aria-label="Open menu">
@@ -244,8 +247,8 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 <section class="sec" id="range"><div class="pin"><div class="wrap rv"><span class="lab">The collection</span><h2 class="h2">Three sizes. One standard of clean.</h2>
 <div class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Swipe or scroll sideways</div></div>
 <div class="sl" tabindex="0" aria-label="KRISTAA water sizes">
-<div class="cd" id="c1"><div class="im"><img class="mt2" src="assets/mountains_ow.webp" alt=""><img class="bt" src="assets/b250.webp" alt="KRISTAA 250 mL bottle"></div><div class="tx"><span class="tag">Pocket size</span><h3>250 mL<br>Packaged water</h3><ul><li>Small, light and easy to carry</li><li>Made for meetings, school bags and travel</li></ul><a class="pillbtn lt" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a><div class="nvb"><a href="#c2" aria-label="Next size"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a></div></div></div>
-<div class="cd" id="c2"><div class="im"><img class="mt2" src="assets/mountains_ow.webp" alt=""><img class="bt" src="assets/b500.webp" alt="KRISTAA 500 mL bottle"></div><div class="tx"><span class="tag">Everyday</span><h3>500 mL<br>Packaged water</h3><ul><li>The all-day bottle for desk, car and gym</li><li>Sealed, clean and batch marked</li></ul><a class="pillbtn lt" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a><div class="nvb"><a href="#c1" aria-label="Previous size"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a><a href="#c3" aria-label="Next size"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a></div></div></div>
+<div class="cd" id="c1"><div class="im"><img class="mt2" src="assets/mountains_ow.webp" alt=""><img class="bt" src="assets/b250.webp" alt="KRISTAA 250 mL bottle"></div><div class="tx"><span class="tag">Pocket size</span><h3>250 mL<br>Packaged water</h3><ul><li>Small, light and easy to carry</li><li>Made for meetings, school bags and travel</li></ul><a class="pillbtn lt" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a></div></div>
+<div class="cd" id="c2"><div class="im"><img class="mt2" src="assets/mountains_ow.webp" alt=""><img class="bt" src="assets/b500.webp" alt="KRISTAA 500 mL bottle"></div><div class="tx"><span class="tag">Everyday</span><h3>500 mL<br>Packaged water</h3><ul><li>The all-day bottle for desk, car and gym</li><li>Sealed, clean and batch marked</li></ul><a class="pillbtn lt" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a></div></div>
 <div class="cd" id="c3"><div class="im"><img class="mt2" src="assets/mountains_ow.webp" alt=""><img class="bt" src="assets/b1l.webp" alt="KRISTAA 1 litre bottle"></div><div class="tx"><span class="tag">Family size</span><h3>1 L<br>Packaged water</h3><ul><li>Plenty for the table, the road and the family</li><li>Easy to pour, easy to recycle</li></ul><a class="pillbtn lt" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a></div></div>
 </div>
 </div></section>
@@ -280,7 +283,7 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 <button class="pillbtn lt" type="submit"><b class="tf"><span>Send enquiry</span><span aria-hidden="true">Send enquiry</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></button>
 </form></div>
 <div class="info"><b>Email</b><span>info@kristaawater.com</span><b>Plant</b><span>KGP Beverages, 5 No. 124 A1 and 124/18, Hubli Karwar Road, Anchatageri, Dharwad, Karnataka – 580024</span></div>
-<div class="nvb"><a href="#c2" aria-label="Previous size"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a></div></div></div></section>
+</div></div></section>
 
 <section class="faq" id="faq"><div class="wrap" style="max-width:860px"><span class="lab">FAQ</span><h2 class="h2" style="margin-bottom:36px">Good to know</h2>
 <details><summary>Where can I buy KRISTAA?</summary><p>Use the dealer form above and we will connect you to your nearest distributor.</p></details>
@@ -293,5 +296,5 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 <footer class="ft"><div class="wrap"><img src="assets/word_bg.webp" alt="KRISTAA"><nav aria-label="Footer"><a href="#range">Shop</a><a href="#quality">Quality</a><a href="#contact">Dealers</a><a href="#faq">FAQ</a></nav><small>© 2026 KGP Beverages · www.kristaawater.com</small></div></footer>
 <div class="fl"><a class="pillbtn" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></i></a></div>
 </div>
-<script>(function(){var w=document.getElementById('range'),t=w&&w.querySelector('.sl');if(!t)return;w.classList.add('js');var cur=0,tgt=0,run=false,tm=0,touching=false;function geo(){var r=w.getBoundingClientRect(),vh=window.innerHeight,tot=r.height-vh,mx=Math.max(0,t.scrollWidth-document.documentElement.clientWidth);return{r:r,tot:tot,mx:mx,top:r.top+window.scrollY}}function calc(){var g=geo(),p=g.tot>0?-g.r.top/g.tot:0;p=Math.max(0,Math.min(1,p));tgt=-p*g.mx}function tick(){cur+=(tgt-cur)*.14;if(Math.abs(tgt-cur)<.3){cur=tgt;run=false}t.style.transform='translate3d('+cur.toFixed(1)+'px,0,0)';if(run)requestAnimationFrame(tick)}function snap(){if(touching)return;var g=geo();if(g.tot<=0||g.mx<=0)return;var p=-g.r.top/g.tot;if(p<=0.02||p>=0.98)return;var cs=t.children,best=0,bd=9,ps=[];for(var i=0;i<cs.length;i++){var x=cs[i].offsetLeft-parseFloat(getComputedStyle(t).paddingLeft||0);ps.push(Math.max(0,Math.min(1,x/g.mx)))}ps[ps.length-1]=1;for(i=0;i<ps.length;i++){var d=Math.abs(ps[i]-p);if(d<bd){bd=d;best=i}}window.scrollTo({top:g.top+ps[best]*g.tot,behavior:'smooth'})}function u(){calc();if(!run){run=true;requestAnimationFrame(tick)}clearTimeout(tm);tm=setTimeout(snap,140)}addEventListener('touchstart',function(){touching=true},{passive:true});addEventListener('touchend',function(){touching=false;clearTimeout(tm);tm=setTimeout(snap,160)},{passive:true});addEventListener('scroll',u,{passive:true});addEventListener('resize',function(){calc();cur=tgt;u()});addEventListener('load',function(){calc();cur=tgt;u()});calc();cur=tgt;u()})();</script>
+<script>(function(){var w=document.getElementById('range'),t=w&&w.querySelector('.sl');if(!t)return;w.classList.add('js');var tm=0,touching=false,snapping=false,ticking=false;function geo(){var r=w.getBoundingClientRect();return{r:r,tot:r.height-window.innerHeight,mx:Math.max(0,t.scrollWidth-document.documentElement.clientWidth),top:r.top+window.scrollY}}function paint(){ticking=false;var g=geo(),p=g.tot>0?-g.r.top/g.tot:0;p=Math.max(0,Math.min(1,p));t.style.transform='translate3d('+(-p*g.mx).toFixed(1)+'px,0,0)'}function snap(){if(touching||snapping)return;var g=geo();if(g.tot<=0||g.mx<=0)return;var p=-g.r.top/g.tot;if(p<=0.03||p>=0.97)return;var cs=t.children,pl=parseFloat(getComputedStyle(t).paddingLeft)||0,ps=[],best=0,bd=9,i;for(i=0;i<cs.length;i++)ps.push(Math.max(0,Math.min(1,(cs[i].offsetLeft-pl)/g.mx)));ps[ps.length-1]=1;for(i=0;i<ps.length;i++){var d=Math.abs(ps[i]-p);if(d<bd){bd=d;best=i}}if(bd*g.tot<6)return;snapping=true;window.scrollTo({top:g.top+ps[best]*g.tot,behavior:'smooth'});setTimeout(function(){snapping=false},800)}function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(paint)}clearTimeout(tm);if(!snapping)tm=setTimeout(snap,180)}addEventListener('touchstart',function(){touching=true},{passive:true});addEventListener('touchend',function(){touching=false;clearTimeout(tm);tm=setTimeout(snap,220)},{passive:true});addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',paint);addEventListener('load',paint);paint()})();</script>
 </body></html>
