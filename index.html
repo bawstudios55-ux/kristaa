@@ -189,23 +189,34 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 @supports (animation-timeline:view()){
 .mqw div{animation:scroll 32s linear infinite,mqL linear both;animation-timeline:auto,view()}
 .mqw div.r2{animation:scroll 40s linear infinite reverse,mqR linear both;animation-timeline:auto,view()}
-@media (min-width:861px){
+@media (min-width:0px){
 #range{padding:0;height:300vh;view-timeline:--pin block}
-#range .pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-top:70px}
+#range .pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-top:70px}
 #range .sl{overflow:visible;scroll-snap-type:none;width:max-content;padding-left:max(24px,calc((100vw - 1192px)/2));padding-right:max(24px,calc((100vw - 1192px)/2));animation:track linear both;animation-timeline:--pin;animation-range:cover 25% cover 75%}
 #range .cd{flex:0 0 min(900px,76vw)}
 #range .nvb{display:none}
 }
+@media (max-width:860px){
+#range{height:280vh}
+#range .pin{padding-top:64px;justify-content:flex-start}
+#range .pin .wrap{padding-top:16px}
+#range .sl{padding:28px 20px 20px;gap:14px}
+#range .cd{flex:0 0 82vw;min-height:0}
+#range .cd .im{flex:0 0 auto;width:100%;min-height:0;padding:20px 16px 0}
+#range .cd .im img.bt{height:210px}
+#range .cd .tx{flex:0 0 auto;width:100%;padding:22px 20px 26px}
+#range .cd h3{font-size:1.4rem;margin-bottom:10px}
+#range .cd ul{margin-bottom:18px}
 }
-/* dealer block: full width, no overlap */
-.dealer,.dealer{margin:0 !important;border-radius:36px 36px 0 0;animation:none !important}
-#moments{padding-bottom:90px}
+}
 
-/* video hero: show more of the frame, less zoom */
-.hero{min-height:0;aspect-ratio:16/9;max-height:100vh}
-.hero .bg{object-position:center}
-.hero .in{padding:0 24px}
-@media (max-width:860px){.hero{aspect-ratio:4/3;min-height:420px}}
+@media (max-width:860px){
+.hero{aspect-ratio:auto;min-height:0;height:min(420px,62svh)}
+.hero .in h1{font-size:1.5rem;letter-spacing:.04em;line-height:1.2}
+.hero .in p{font-size:.6875rem;letter-spacing:.1em;margin-top:12px}
+.hero .in{padding:0 22px;max-width:100%}
+.hero .cue{bottom:18px}
+}
 </style></head><body><div class="k2">
 <header>
 <input type="checkbox" id="mn" class="sr" aria-label="Open menu">
