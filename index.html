@@ -230,6 +230,25 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 #range{position:relative;z-index:1}
 #range.js .sl{animation:none !important;transform:none !important;overflow-x:hidden !important;overflow-y:hidden;width:auto !important;scroll-snap-type:none !important;scroll-behavior:auto !important;will-change:auto}
 #range .cd .im img.bt{animation:none}
+
+/* pin sized from one stable value (--vh) so it never unpins before the cards finish */
+#range{height:calc(var(--vh,1vh)*360) !important}
+#range .pin{height:calc(var(--vh,1vh)*100) !important}
+@media (max-width:860px){
+#range{height:calc(var(--vh,1vh)*520) !important}
+#range .pin{padding-top:68px;justify-content:center}
+#range .pin .wrap{padding-top:0}
+#range .pin .lab,#range .pin .hint{display:none}
+#range .pin .h2{font-size:min(1.6rem,calc(var(--vh,1vh)*4.2));line-height:1.12}
+#range .sl{padding:16px 20px 16px;gap:14px}
+#range .cd .im{padding:12px 16px 0}
+#range .cd .im img.bt{height:min(190px,calc(var(--vh,1vh)*23))}
+#range .cd .tag{display:none}
+#range .cd .tx{padding:16px 18px 20px}
+#range .cd h3{font-size:1.15rem;margin-bottom:8px}
+#range .cd ul{font-size:.8125rem;margin-bottom:14px}
+#range .cd li{margin-bottom:3px}
+}
 </style></head><body><div class="k2">
 <header>
 <input type="checkbox" id="mn" class="sr" aria-label="Open menu">
@@ -302,5 +321,5 @@ header{background:rgba(247,244,238,0);border-color:transparent;color:#F7F4EE;ani
 <footer class="ft"><div class="wrap"><img src="assets/word_bg.webp" alt="KRISTAA"><nav aria-label="Footer"><a href="#range">Shop</a><a href="#quality">Quality</a><a href="#contact">Dealers</a><a href="#faq">FAQ</a></nav><small>© 2026 KGP Beverages · www.kristaawater.com</small></div></footer>
 <div class="fl"><a class="pillbtn" href="#contact"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></i></a></div>
 </div>
-<script>(function(){var w=document.getElementById('range'),t=w&&w.querySelector('.sl');if(!t)return;w.classList.add('js');var tm=0,touching=false,snapping=false,ticking=false;function geo(){var r=w.getBoundingClientRect();return{r:r,tot:r.height-window.innerHeight,mx:Math.max(0,t.scrollWidth-t.clientWidth),top:r.top+window.pageYOffset}}function paint(){ticking=false;var g=geo(),p=g.tot>0?-g.r.top/g.tot:0;p=Math.max(0,Math.min(1,p));t.scrollLeft=Math.round(p*g.mx)}function snap(){if(touching||snapping)return;var g=geo();if(g.tot<=0||g.mx<=0)return;var p=-g.r.top/g.tot;if(p<=0.03||p>=0.97)return;var cs=t.children,pl=parseFloat(getComputedStyle(t).paddingLeft)||0,ps=[],best=0,bd=9,i;for(i=0;i<cs.length;i++)ps.push(Math.max(0,Math.min(1,(cs[i].offsetLeft-pl)/g.mx)));ps[ps.length-1]=1;for(i=0;i<ps.length;i++){var d=Math.abs(ps[i]-p);if(d<bd){bd=d;best=i}}if(bd*g.tot<6)return;snapping=true;window.scrollTo({top:g.top+ps[best]*g.tot,behavior:'smooth'});setTimeout(function(){snapping=false},800)}function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(paint)}clearTimeout(tm);if(!snapping)tm=setTimeout(snap,180)}addEventListener('touchstart',function(){touching=true},{passive:true});addEventListener('touchend',function(){touching=false;clearTimeout(tm);tm=setTimeout(snap,220)},{passive:true});addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',paint);addEventListener('load',paint);paint()})();</script>
+<script>(function(){var d=document.documentElement,w=document.getElementById('range'),t=w&&w.querySelector('.sl');if(!t)return;var lw=0,H=0;function setVh(){if(window.innerWidth!==lw||!H){lw=window.innerWidth;H=window.innerHeight;d.style.setProperty('--vh',(H/100)+'px')}}setVh();w.classList.add('js');var tm=0,touching=false,snapping=false,ticking=false,A=0.05,B=0.93;function geo(){var r=w.getBoundingClientRect();return{r:r,tot:r.height-H,mx:Math.max(0,t.scrollWidth-t.clientWidth),top:r.top+window.pageYOffset}}function prog(g){var s=g.tot>0?-g.r.top/g.tot:0;return Math.max(0,Math.min(1,(s-A)/(B-A)))}function paint(){ticking=false;var g=geo();t.scrollLeft=Math.round(prog(g)*g.mx)}function snap(){if(touching||snapping)return;var g=geo();if(g.tot<=0||g.mx<=0)return;var s=-g.r.top/g.tot;if(s<=A*0.6||s>=B+0.02)return;var p=prog(g),cs=t.children,pl=parseFloat(getComputedStyle(t).paddingLeft)||0,ps=[],best=0,bd=9,i;for(i=0;i<cs.length;i++)ps.push(Math.max(0,Math.min(1,(cs[i].offsetLeft-pl)/g.mx)));ps[ps.length-1]=1;for(i=0;i<ps.length;i++){var dd=Math.abs(ps[i]-p);if(dd<bd){bd=dd;best=i}}if(bd<0.02)return;snapping=true;window.scrollTo({top:g.top+(A+ps[best]*(B-A))*g.tot,behavior:'smooth'});setTimeout(function(){snapping=false},800)}function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(paint)}clearTimeout(tm);if(!snapping)tm=setTimeout(snap,180)}addEventListener('touchstart',function(){touching=true},{passive:true});addEventListener('touchend',function(){touching=false;clearTimeout(tm);tm=setTimeout(snap,220)},{passive:true});addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',function(){setVh();paint()});addEventListener('load',function(){setVh();paint()});paint()})();</script>
 </body></html>
