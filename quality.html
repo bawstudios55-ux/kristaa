@@ -293,6 +293,20 @@ header.hid{transform:translateY(-110%)}
 /* menu opens (checkbox sits outside .nv) */
 @media (max-width:860px){#mn:checked ~ .nv .mm{display:flex}.mm{z-index:70}}
 
+/* fly-through gallery + growing video (like the reference) */
+#fly{position:relative;height:420vh;background:#5A1228;z-index:1}
+#fly .stage{position:absolute;top:0;left:0;right:0;height:100vh;overflow:hidden;background:#5A1228}
+#fly .fis{position:absolute;inset:0}
+#fly .fi{position:absolute;left:50%;top:50%;width:clamp(110px,16vw,240px);aspect-ratio:4/5;object-fit:cover;border-radius:14px;opacity:0;transform:translate(-50%,-50%) scale(.3);will-change:transform,opacity;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+#fly .fi[src*="b500"]{object-fit:contain;background:#F7F4EE}
+#fly .ft2{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#F7F4EE;font-size:clamp(2.2rem,6.5vw,5.5rem);text-transform:uppercase;letter-spacing:.04em;line-height:1.05;z-index:2;margin:0;pointer-events:none}
+#fly .vbox{position:absolute;inset:0;z-index:3;clip-path:inset(50% 50% 50% 50% round 999px);-webkit-clip-path:inset(50% 50% 50% 50% round 999px)}
+#fly .vbox video{width:100%;height:100%;object-fit:cover;display:block}
+#fly .vcap{position:absolute;left:0;right:0;bottom:8%;text-align:center;color:#F7F4EE;font-weight:500;letter-spacing:.2em;text-transform:uppercase;font-size:.8125rem;margin:0;opacity:0;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+@media (max-width:860px){#fly{height:380vh}#fly .fi{width:30vw}}
+#fly .vcap{left:50%;right:auto;transform:translateX(-50%);background:rgba(90,18,40,.85);border-radius:999px;padding:12px 22px;white-space:nowrap;text-shadow:none}
+@media (max-width:860px){#fly .vcap{font-size:.625rem;letter-spacing:.12em;padding:10px 16px}}
+
 /* inner pages */
 .inner header{animation:none !important;background:#F7F4EE !important;color:#5A1228 !important;border-color:rgba(90,18,40,.12) !important;margin-bottom:0 !important}
 .inner .nv .lg .d{opacity:0 !important;animation:none !important}.inner .nv .lg .w{opacity:1 !important;animation:none !important}
