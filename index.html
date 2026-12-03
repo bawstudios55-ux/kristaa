@@ -324,6 +324,24 @@ header.hid{transform:translateY(-110%)}
 .hero .in h1{font-size:1.7rem}
 }
 @media (max-width:860px){.hero .bg{aspect-ratio:4/3 !important;object-position:68% 50%}}
+/* phone: text sits on the video, video fades down into the dark floor */
+@media (max-width:860px){
+.hero{height:auto !important;display:block;padding-top:68px;background:#2a1013;overflow:hidden}
+.hero .bg{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:1/1 !important;object-fit:cover;object-position:73% 50%}
+.hero::after{content:"";position:absolute;left:0;right:0;top:calc(68px + 100vw - 190px);bottom:0;background:linear-gradient(180deg,rgba(42,16,19,0),#2a1013 62%);pointer-events:none;z-index:1}
+.hero .in{position:relative;z-index:2;margin-top:-120px;padding:0 22px 56px !important;text-align:left;max-width:100%}
+.hero .in h1{font-size:1.7rem;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero .in p{text-shadow:0 1px 12px rgba(0,0,0,.5)}
+}
+@media (max-width:860px){
+.hero .bg{aspect-ratio:6/5 !important;object-position:62% 50%}
+.hero::after{top:calc(68px + 120vw*.8333 - 110px)}
+.hero .in{margin-top:-46px}
+}
+@media (max-width:860px){
+.hero::after{top:calc(68px + 83.34vw - 70px)}
+.hero .in{margin-top:-24px}
+}
 </style></head><body><div class="k2">
 <header>
 <input type="checkbox" id="mn" class="sr" aria-label="Open menu">
