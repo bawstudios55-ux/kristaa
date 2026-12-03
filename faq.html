@@ -307,6 +307,23 @@ header.hid{transform:translateY(-110%)}
 #fly .vcap{left:50%;right:auto;transform:translateX(-50%);background:rgba(90,18,40,.85);border-radius:999px;padding:12px 22px;white-space:nowrap;text-shadow:none}
 @media (max-width:860px){#fly .vcap{font-size:.625rem;letter-spacing:.12em;padding:10px 16px}}
 
+/* hero: new bottles video, text kept clear of the bottles */
+.hero::before{background:linear-gradient(90deg,rgba(50,6,20,.6),rgba(50,6,20,0) 48%) !important}
+.hero .bg{object-position:50% 50%}
+@media (min-width:861px){
+.hero{justify-content:flex-start}
+.hero .in{text-align:left;padding:0 0 0 6vw;max-width:36%}
+.hero h1{font-size:clamp(1.6rem,3.4vw,3.4rem);letter-spacing:.05em}
+.hero p{font-size:.75rem;letter-spacing:.16em}
+}
+@media (max-width:860px){
+.hero{height:auto !important;display:block;background:#5A1228;padding-top:68px}
+.hero::before{display:none !important}
+.hero .bg{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:60% 50%}
+.hero .in{padding:26px 22px 44px !important;text-align:left;max-width:100%}
+.hero .in h1{font-size:1.7rem}
+}
+
 /* inner pages */
 .inner header{animation:none !important;background:#F7F4EE !important;color:#5A1228 !important;border-color:rgba(90,18,40,.12) !important;margin-bottom:0 !important}
 .inner .nv .lg .d{opacity:0 !important;animation:none !important}.inner .nv .lg .w{opacity:1 !important;animation:none !important}
