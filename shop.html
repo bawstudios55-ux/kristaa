@@ -362,6 +362,24 @@ header.hid{transform:translateY(-110%)}
 @media (max-width:860px){.hero{height:calc(68px + 112vw) !important}.hero .bg{object-position:57% 50% !important}}
 @media (max-width:860px){.hero{height:calc(68px + 100vw) !important}.hero .bg{object-position:60% 50% !important}.hero .in{bottom:40px}.hero::after{height:42%}}
 @media (max-width:860px){.hero .bg{object-position:66% 50% !important}}
+/* scroll section caption: clean label at bottom-left, no pill */
+#fly .vbox::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(180deg,rgba(30,8,14,0),rgba(30,8,14,.55));pointer-events:none}
+#fly .vcap{left:6vw !important;right:auto !important;bottom:9vh !important;transform:none !important;background:none !important;padding:16px 0 0 !important;border-top:1.5px solid rgba(247,244,238,.7);border-radius:0 !important;font-size:clamp(.8125rem,1.1vw,1.0625rem) !important;letter-spacing:.2em !important;white-space:normal !important;max-width:80vw;z-index:2;text-shadow:0 1px 14px rgba(0,0,0,.35) !important}
+@media (max-width:860px){#fly .vcap{left:22px !important;bottom:12vh !important;font-size:.75rem !important;letter-spacing:.14em !important;padding-top:12px !important}}
+/* phone hero text: centred under the bottles */
+@media (max-width:860px){
+.hero .in{text-align:center !important;bottom:34px !important;padding:0 18px !important}
+.hero .in h1{font-size:clamp(1.7rem,7.6vw,2.1rem) !important;letter-spacing:.05em !important;line-height:1.12 !important}
+.hero .in p{font-size:.8125rem !important;letter-spacing:.1em !important;margin-top:12px !important;line-height:1.5}
+.hero::after{height:50% !important;background:linear-gradient(180deg,rgba(30,8,14,0),rgba(30,8,14,.82)) !important}
+}
+br.mb{display:none}
+@media (max-width:860px){
+br.mb{display:inline}.sd{display:none}
+.hero .in{bottom:62px !important}
+.hero .in p{font-size:.875rem !important;letter-spacing:.14em !important;margin-top:14px !important}
+#fly .vcap{text-align:left;font-size:.8125rem !important;line-height:1.7}
+}
 
 /* inner pages */
 .inner header{animation:none !important;background:#F7F4EE !important;color:#5A1228 !important;border-color:rgba(90,18,40,.12) !important;margin-bottom:0 !important}
