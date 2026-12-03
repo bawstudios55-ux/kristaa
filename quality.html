@@ -350,6 +350,18 @@ header.hid{transform:translateY(-110%)}
 .hero::after{top:calc(68px + 83.34vw - 40px) !important;background:linear-gradient(180deg,rgba(42,16,19,0),rgba(42,16,19,.35) 30%,rgba(42,16,19,.55)) !important}
 .hero .in{z-index:3}
 }
+/* phone: ONE video box, text sits inside it at the bottom */
+@media (max-width:860px){
+.hero{position:relative !important;display:block;height:calc(68px + 118vw) !important;padding-top:0 !important;background:#2a1013}
+.hero .bg2{display:none !important}
+.hero .bg{position:absolute !important;left:0;right:0;top:68px;bottom:0;width:100%;height:auto !important;aspect-ratio:auto !important;object-fit:cover;object-position:54% 50% !important;z-index:0}
+.hero::after{top:auto !important;bottom:0;height:46%;background:linear-gradient(180deg,rgba(30,8,14,0),rgba(30,8,14,.75)) !important;z-index:1}
+.hero .in{position:absolute !important;left:0;right:0;bottom:44px;margin:0 !important;padding:0 22px !important;z-index:3}
+}
+@media (max-width:860px){.hero .bg{height:calc(100% - 68px) !important;bottom:auto}}
+@media (max-width:860px){.hero{height:calc(68px + 112vw) !important}.hero .bg{object-position:57% 50% !important}}
+@media (max-width:860px){.hero{height:calc(68px + 100vw) !important}.hero .bg{object-position:60% 50% !important}.hero .in{bottom:40px}.hero::after{height:42%}}
+@media (max-width:860px){.hero .bg{object-position:66% 50% !important}}
 
 /* inner pages */
 .inner header{animation:none !important;background:#F7F4EE !important;color:#5A1228 !important;border-color:rgba(90,18,40,.12) !important;margin-bottom:0 !important}
@@ -407,7 +419,7 @@ header.hid{transform:translateY(-110%)}
 </div>
 </header>
 <section class="ph"><div class="wrap"><span class="lab">Quality</span><h1>Every moment deserves better hydration.</h1><p>From the source to the seal, every bottle of KRISTAA is handled with care and checked before it leaves our plant.</p></div></section>
-<section class="sec"><div class="wrap rv"><span class="lab">Our process</span><h2 class="h2">From source to seal</h2><div class="steps"><div><h3>Sourced</h3><p>Water is drawn and collected at our plant in Dharwad.</p></div><div><h3>Purified</h3><p>It goes through multi-stage filtration and purification.</p></div><div><h3>Tested</h3><p>Every batch is tested before dispatch.</p></div><div><h3>Sealed</h3><p>Bottles are filled, sealed and batch marked.</p></div></div></div></section>
+<section class="sec"><div class="wrap rv"><span class="lab">Our process</span><h2 class="h2">From source to seal</h2><div class="steps"><div><h3>Sourced</h3><p>Water is collected and treated at our plant in Dharwad.</p></div><div><h3>Purified</h3><p>It goes through multi-stage filtration and purification.</p></div><div><h3>Tested</h3><p>Every batch is tested before dispatch.</p></div><div><h3>Sealed</h3><p>Bottles are filled, sealed and batch marked.</p></div></div></div></section>
 <section class="sec"><div class="wrap rv"><span class="lab">In your hand</span><h2 class="h2">Clean you can see</h2><p class="lead">A clear bottle, a tight seal and a batch mark on every pack, so you always know what you are drinking.</p><div class="big"><img src="/assets/pink.jpg" alt="A hand holding a KRISTAA bottle in front of rows of bottles"></div></div></section>
 <section class="cta"><div class="wrap"><span class="lab">Dealers and bulk orders</span><h2 class="h2">Want KRISTAA in your shop, hotel or event?</h2><a class="pillbtn lt" href="/dealers"><b class="tf"><span>Send an enquiry</span><span aria-hidden="true">Send an enquiry</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a></div></section>
 <footer class="ft"><div class="wrap"><a href="/"><img src="/assets/word_bg.webp" alt="KRISTAA"></a><nav aria-label="Footer"><a href="/shop">Shop</a><a href="/quality">Quality</a><a href="/moments">Moments</a><a href="/faq">FAQ</a><a href="/dealers">Dealers</a></nav><small>© 2026 KGP Beverages · www.kristaawater.com</small></div></footer>
