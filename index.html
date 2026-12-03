@@ -342,6 +342,14 @@ header.hid{transform:translateY(-110%)}
 .hero::after{top:calc(68px + 83.34vw - 70px)}
 .hero .in{margin-top:-24px}
 }
+/* phone: video continues behind the text (mirrored floor reflection) */
+.hero .bg2{display:none}
+@media (max-width:860px){
+.hero .bg2{display:block;position:absolute;left:0;right:0;top:calc(68px + 83.34vw - 1px);bottom:0;width:100%;height:auto;object-fit:cover;object-position:62% 100%;transform:scaleY(-1);filter:blur(3px) brightness(.7);z-index:0}
+.hero .bg{z-index:1}
+.hero::after{top:calc(68px + 83.34vw - 40px) !important;background:linear-gradient(180deg,rgba(42,16,19,0),rgba(42,16,19,.35) 30%,rgba(42,16,19,.55)) !important}
+.hero .in{z-index:3}
+}
 </style></head><body><div class="k2">
 <header>
 <input type="checkbox" id="mn" class="sr" aria-label="Open menu">
@@ -355,9 +363,9 @@ header.hid{transform:translateY(-110%)}
 </header>
 
 <section class="hero" id="top">
-<video class="bg" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>
+<video class="bg" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video><video class="bg2" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 
-<script>(function(){var v=document.querySelector(".hero .bg");if(v&&window.matchMedia("(max-width:860px)").matches){v.innerHTML='<source src="assets/hero_m.mp4" type="video/mp4">';v.load();var p=v.play();if(p&&p.catch)p.catch(function(){})}})();</script>
+<script>(function(){var v=document.querySelector(".hero .bg");if(v&&window.matchMedia("(max-width:860px)").matches){v.innerHTML='<source src="assets/hero_m.mp4" type="video/mp4">';v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});var v2=document.querySelector(".hero .bg2");if(v2){v2.innerHTML=v.innerHTML;v2.load();var q=v2.play();if(q&&q.catch)q.catch(function(){})}}})();</script>
 <div class="in"><h1>Clarity in every sip</h1><p>Packaged drinking water · Dharwad, Karnataka</p></div>
 
 
