@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moments – KRISTAA</title><style>body{margin:0}@font-face{font-family:"AE";font-weight:400;src:url(/assets/AE-Regular.woff) format("truetype")}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moments – KRISTAA</title><meta name="theme-color" content="#5A1228"><link rel="icon" type="image/png" href="/assets/favicon.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><style>body{margin:0}@font-face{font-family:"AE";font-weight:400;src:url(/assets/AE-Regular.woff) format("truetype")}
 @font-face{font-family:"AE";font-weight:500;src:url(/assets/AE-Medium.woff) format("truetype")}
 @font-face{font-family:"AE";font-weight:700;src:url(/assets/AE-Bold.woff) format("truetype")}
 @font-face{font-family:"PP";font-weight:400;src:url(/assets/P-Regular.woff) format("truetype")}
@@ -381,6 +381,57 @@ br.mb{display:inline}.sd{display:none}
 #fly .vcap{text-align:left;font-size:.8125rem !important;line-height:1.7}
 }
 
+/* ===== polish pass: mockups, story block, bento moments, footer ===== */
+::selection{background:#5A1228;color:#F7F4EE}
+.h2,.ph h1{text-wrap:balance}
+.k2 a:focus-visible,.k2 button:focus-visible,.k2 summary:focus-visible,.k2 input:focus-visible,.k2 select:focus-visible,.k2 textarea:focus-visible{outline:2px solid #5A1228;outline-offset:3px}
+.dealer a:focus-visible,.ft a:focus-visible,.ph a:focus-visible,.cta a:focus-visible{outline-color:#F7F4EE}
+/* story block (home) */
+.story{padding:120px 0 80px !important;border-radius:36px 36px 0 0;margin-top:-36px;position:relative;background:#F7F4EE}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:72px;align-items:center}
+.sm .h2{max-width:520px}
+.lead{max-width:520px;font-size:1.0625rem;margin:18px 0 0}
+.tick{list-style:none;padding:0;margin:26px 0 34px;display:grid;gap:12px}
+.tick li{position:relative;padding-left:34px;font-weight:500}
+.tick li::before{content:"";position:absolute;left:0;top:.28em;width:20px;height:20px;border-radius:50%;background:#5A1228 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F7F4EE' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 12.5l4 4 8-9'/></svg>") center/12px no-repeat}
+.sp{position:relative;padding-bottom:16%}
+.sp figure{margin:0;overflow:hidden;border-radius:28px;will-change:transform}
+.sp img{display:block;width:100%;height:100%;object-fit:cover}
+.s1{width:74%;aspect-ratio:4/5}
+.s2{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:4/5;border:8px solid #F7F4EE;box-shadow:0 26px 56px rgba(90,18,40,.25)}
+/* bento moments (home) */
+.bento{display:grid !important;grid-template-columns:1.1fr 1fr 1fr;grid-auto-rows:clamp(240px,25vw,360px);gap:14px;margin-top:44px}
+.bento a{aspect-ratio:auto !important;border-radius:24px}
+.bento a.tall{grid-row:span 2}
+.bento img{height:100%}
+.more{margin-top:32px}
+/* footer */
+.k2 footer.ft{background:#5A1228;color:#F7F4EE;border:0;border-radius:36px 36px 0 0;margin:0 8px;padding:72px 0 100px}
+.k2 footer.ft .wrap{display:block}
+.ft1{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px;padding-bottom:48px;border-bottom:1px solid rgba(247,244,238,.2)}
+.k2 .ft .fwm{padding:0}
+.k2 .ft .fwm img{height:clamp(34px,5vw,54px)}
+.ft1 p{margin:0;font-family:"AE",sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:.8125rem;flex:1 1 200px}
+.ft2{display:grid;grid-template-columns:.8fr 1.6fr 1.2fr;gap:36px 48px;padding:44px 0}
+.ft2 b{display:block;font-weight:500;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;opacity:.7;margin-bottom:14px}
+.ft2 span{display:block;max-width:420px;line-height:1.7}
+.k2 .ft2 nav{display:flex;flex-direction:column;gap:0}
+.k2 .ft2 a{padding:6px 0}
+.ft3{padding-top:24px;border-top:1px solid rgba(247,244,238,.2);opacity:.75}
+/* floating Enquire turns light over dark blocks */
+.fl.inv .pillbtn{background:#F7F4EE;color:#5A1228 !important}
+.fl.inv .pillbtn i{background:#5A1228}.fl.inv .pillbtn svg{stroke:#F7F4EE}
+@media (max-width:860px){
+.story{padding:64px 0 40px !important}
+.sgrid{grid-template-columns:1fr;gap:44px}
+.bento{grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:10px}
+.bento a{aspect-ratio:1/1 !important}
+.bento a.tall{grid-column:span 2;grid-row:auto;aspect-ratio:4/3 !important}
+.k2 footer.ft{margin:0 4px;padding:52px 0 96px;border-radius:26px 26px 0 0}
+.ft2{grid-template-columns:1fr 1fr;gap:30px 24px}.ft2>div:nth-child(2){grid-column:1/-1;order:3}
+.fl.inv .pillbtn{background:#F7F4EE}.fl.inv .pillbtn i{background:#F7F4EE}.fl.inv .pillbtn svg{stroke:#5A1228}
+}
+
 /* inner pages */
 .inner header{animation:none !important;background:#F7F4EE !important;color:#5A1228 !important;border-color:rgba(90,18,40,.12) !important;margin-bottom:0 !important}
 .inner .nv .lg .d{opacity:0 !important;animation:none !important}.inner .nv .lg .w{opacity:1 !important;animation:none !important}
@@ -424,6 +475,7 @@ br.mb{display:inline}.sd{display:none}
 .cta{padding:10px 0 70px}.cta .wrap{padding:40px 24px;border-radius:26px}
 .inner .dealer{margin:40px 8px 0 !important;border-radius:26px}
 }
+.cd .im img.mk{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.sf{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/5}.sf img{width:100%;height:100%;object-fit:cover;display:block}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px}.duo figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/5}.duo img{width:100%;height:100%;object-fit:cover;display:block}.gal figure img{object-fit:cover}@media(max-width:860px){.split{grid-template-columns:1fr;gap:32px}.duo{gap:8px}}
 .rv.pre{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.pre.in{opacity:1;transform:none}
 </style></head><body><div class="k2 inner">
 <header>
@@ -437,9 +489,8 @@ br.mb{display:inline}.sd{display:none}
 </div>
 </header>
 <section class="ph"><div class="wrap"><span class="lab">Moments</span><h1>Made for every table.</h1><p>At work, at the pool, at the party or at dinner. KRISTAA fits right in.</p></div></section>
-<section class="sec"><div class="wrap rv"><span class="lab">Gallery</span><h2 class="h2">Where KRISTAA goes</h2><div class="gal"><figure><img src="/assets/pool.jpg" alt="Poolside" loading="lazy"><figcaption><b>Poolside</b>Cool and clear on a hot day.</figcaption></figure><figure><img src="/assets/elevator.jpg" alt="At work" loading="lazy"><figcaption><b>At work</b>The everyday bottle for busy days.</figcaption></figure><figure><img src="/assets/cooler.jpg" alt="At the party" loading="lazy"><figcaption><b>At the party</b>Chilled and ready for a crowd.</figcaption></figure><figure><img src="/assets/motion.jpg" alt="On the table" loading="lazy"><figcaption><b>On the table</b>Set for guests, meetings and meals.</figcaption></figure></div></div></section>
+<section class="sec"><div class="wrap rv"><span class="lab">Gallery</span><h2 class="h2">Where KRISTAA goes</h2><div class="gal"><figure><img src="/assets/m_car.webp" alt="On the go" loading="lazy"><figcaption><b>On the go</b>Cases and bottles, ready for the road.</figcaption></figure><figure><img src="/assets/m_marble.webp" alt="At the table" loading="lazy"><figcaption><b>At the table</b>Set for guests, meetings and meals.</figcaption></figure><figure><img src="/assets/m_still.webp" alt="At home" loading="lazy"><figcaption><b>At home</b>Simple, clear and always on hand.</figcaption></figure><figure><img src="/assets/m_hand.webp" alt="On the shelf" loading="lazy"><figcaption><b>On the shelf</b>Cold, sealed and easy to find.</figcaption></figure><figure><img src="/assets/m_dappled.webp" alt="In the sun" loading="lazy"><figcaption><b>In the sun</b>Small enough for every pocket.</figcaption></figure><figure><img src="/assets/m_glow.webp" alt="In your hand" loading="lazy"><figcaption><b>In your hand</b>The everyday 500 mL.</figcaption></figure><figure><img src="/assets/pool.jpg" alt="Poolside" loading="lazy"><figcaption><b>Poolside</b>Cool and clear on a hot day.</figcaption></figure><figure><img src="/assets/cooler.jpg" alt="At the party" loading="lazy"><figcaption><b>At the party</b>Chilled and ready for a crowd.</figcaption></figure></div></div></section>
 <section class="cta"><div class="wrap"><span class="lab">Dealers and bulk orders</span><h2 class="h2">Want KRISTAA in your shop, hotel or event?</h2><a class="pillbtn lt" href="/dealers"><b class="tf"><span>Send an enquiry</span><span aria-hidden="true">Send an enquiry</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a></div></section>
-<footer class="ft"><div class="wrap"><a href="/"><img src="/assets/word_bg.webp" alt="KRISTAA"></a><nav aria-label="Footer"><a href="/shop">Shop</a><a href="/quality">Quality</a><a href="/moments">Moments</a><a href="/faq">FAQ</a><a href="/dealers">Dealers</a></nav><small>© 2026 KGP Beverages · www.kristaawater.com</small></div></footer>
-<div class="fl"><a class="pillbtn" href="/dealers"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></i></a></div>
+<footer class="ft"><div class="wrap"><div class="ft1"><a href="/" class="fwm" aria-label="KRISTAA home"><img src="/assets/word_ow.webp" alt="KRISTAA"></a><p>Clarity in every sip</p><a class="pillbtn lt" href="/dealers"><b class="tf"><span>Enquire now</span><span aria-hidden="true">Enquire now</span></b><i><span class="ai"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></span></i></a></div><div class="ft2"><nav aria-label="Footer"><b>Explore</b><a href="/shop">Shop</a><a href="/quality">Quality</a><a href="/moments">Moments</a><a href="/faq">FAQ</a><a href="/dealers">Dealers</a></nav><div><b>Plant</b><span>KGP Beverages, 5 No. 124 A1 and 124/18, Hubli Karwar Road, Anchatageri, Dharwad, Karnataka – 580024</span></div><div><b>Email</b><a href="mailto:info@kristaawater.com">info@kristaawater.com</a></div></div><div class="ft3"><small>© 2026 KGP Beverages · www.kristaawater.com</small></div></div></footer><div class="fl"><a class="pillbtn" href="/dealers"><b class="tf"><span>Enquire</span><span aria-hidden="true">Enquire</span></b><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></i></a></div>
 </div>
 <script>(function(){var hd=document.querySelector('header'),mn=document.getElementById('mn'),ly=pageYOffset;addEventListener('scroll',function(){var y=pageYOffset,dy=y-ly;if(y<80||mn.checked)hd.classList.remove('hid');else if(dy>6)hd.classList.add('hid');else if(dy<-6)hd.classList.remove('hid');if(Math.abs(dy)>6)ly=y},{passive:true});document.querySelectorAll('.mm a').forEach(function(a){a.addEventListener('click',function(){mn.checked=false})});var io='IntersectionObserver' in window&&!CSS.supports('animation-timeline:view()');if(io){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){el.classList.add('pre');o.observe(el)})}})();</script></body></html>
